@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos ao Vivo - FuteMAX | Transmissões em HD Grátis</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Pelo FuteMAX você pode assistir jogos ao vivo de todos tipos de esportes Futebol, UFC entre outros de graça!">
+    <meta name="keywords" content="jogos ao vivo, futebol hoje, transmissão ao vivo, futemax jogos, brasileirão ao vivo, champions league">
+    <meta name="author" content="FuteMAX">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://futemax.tax/jogos.html">
+    <meta property="og:title" content="Jogos ao Vivo - FuteMAX">
+    <meta property="og:description" content="Acompanhe todos os jogos de futebol ao vivo no FuteMAX! Transmissões em tempo real, HD gratuito.">
+    <meta property="og:image" content="https://futemax.tax/assets/futemax-logo.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://futemax.tax/jogos.html">
+    <meta property="twitter:title" content="Jogos ao Vivo - FuteMAX">
+    <meta property="twitter:description" content="Acompanhe todos os jogos de futebol ao vivo no FuteMAX! Transmissões em tempo real, HD gratuito.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://futemax.tax/jogos.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Jogos ao Vivo - FuteMAX",
+        "url": "https://futemax.tax/jogos.html",
+        "description": "Página com todos os jogos de futebol ao vivo disponíveis para assistir gratuitamente",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "FuteMAX",
+            "url": "https://futemax.tax"
+        },
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://futemax.tax"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Jogos ao Vivo",
+                    "item": "https://futemax.tax/jogos.html"
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">FuteMAX</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="botao">Início</a></li>
+                    <li><a href="jogos.html" class="botao">Jogos Ao Vivo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="games-header">
+                <h2>Jogos Ao Vivo</h2>
+                <p>Assista aos melhores jogos de futebol em tempo real, grátis e com qualidade HD.</p>
+            </section>
+
+            <section class="games-grid" id="games-container">
+                <div class="loading">
+                    <p>Carregando jogos...</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal para assistir jogos -->
+    <div id="game-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title">Assistir Jogo</h3>
+            <div class="options_iframe" id="player-options">
+                <!-- Opções de players serão inseridas aqui -->
+            </div>
+            <div class="player-container">
+                <iframe id="game-iframe" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FuteMAX. Todos os direitos reservados.</p>
+            <p>Acompanhe o melhor do esporte, grátis e sem complicações.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
